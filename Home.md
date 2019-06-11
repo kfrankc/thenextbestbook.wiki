@@ -17,5 +17,5 @@ Goodreads Dataset: https://sites.google.com/eng.ucsd.edu/ucsdbookgraph/home
 1. Extra Transform Load
 2. 
 3. [Recommendation Engine](https://github.com/kfrankc/thenextbestbook/wiki/Recommendation-Engine)
-4. Flask
+4. [Flask Web App](https://github.com/kfrankc/thenextbestbook/wiki/Flask---Web-App)
 5. [UI](https://github.com/kfrankc/thenextbestbook/wiki/UI)  
