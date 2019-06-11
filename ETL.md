@@ -1,7 +1,7 @@
 ## Description
 
 The ETL module is responsible for extracting data from Amazon and Goodreads data sources, performing transformations and storing it back as JSON files on disk. All relevant modules are stored under `thenextbestbook/etl`. 
-The ETL module uses (pyspark)[https://spark.apache.org/docs/latest/api/python/index.html] and spark's in built (SparkSQL)[https://spark.apache.org/sql/] library
+The ETL module uses [pyspark](https://spark.apache.org/docs/latest/api/python/index.html) and spark's in built [SparkSQL](https://spark.apache.org/sql/) library
 
 ## Setup
 
