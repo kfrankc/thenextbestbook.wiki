@@ -4,6 +4,8 @@ Flask web application is used to serve the results from MongoDB to the User Inte
 
 `pymongo` library is used to connect to the MongoDB 
 
+`pytest` is used for test cases
+
 `mongomock` is used to mock MongoDB object for test cases 
 
 
