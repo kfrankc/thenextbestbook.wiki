@@ -30,7 +30,7 @@ The application starts by default on localhost and Port number 8080
 
 * [`app/controllers/books.py`](https://github.com/kfrankc/thenextbestbook/blob/master/thenextbestbook/flask/app/controllers/books.py): provides routes to access the books collection
 
-* [`app/controllers/models/books.py`](https://github.com/kfrankc/thenextbestbook/blob/master/thenextbestbook/flask/app/controllers/models/books.py): executes the query on the collection and returns the result
+* [`app/models/books.py`](https://github.com/kfrankc/thenextbestbook/blob/master/thenextbestbook/flask/app/models/books.py): executes the query on the collection and returns the result
 
 * [`tests`](https://github.com/kfrankc/thenextbestbook/blob/master/thenextbestbook/flask/tests): contains the test cases for the flask application
 
