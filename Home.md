@@ -13,7 +13,7 @@ Amazon Dataset: http://jmcauley.ucsd.edu/data/amazon/index.html
 Goodreads Dataset: https://sites.google.com/eng.ucsd.edu/ucsdbookgraph/home
 
 ## Setup
-**thenextbestbook** has five components that need to be setup prior to launching the project
+**thenextbestbook** has five components. The following links details the setup process for each component
 1. [Extract Transform Load](https://github.com/kfrankc/thenextbestbook/wiki/ETL)
 2. 
 3. [Recommendation Engine](https://github.com/kfrankc/thenextbestbook/wiki/Recommendation-Engine)
