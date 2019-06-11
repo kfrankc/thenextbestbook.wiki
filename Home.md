@@ -21,7 +21,7 @@ pip install -r requirements.txt
 ```
 **thenextbestbook** has five components. The following links details the setup process for each component
 1. [Extract Transform Load](https://github.com/kfrankc/thenextbestbook/wiki/ETL)
-2. [Database] ()
+2. [Database] (https://github.com/kfrankc/thenextbestbook/wiki/Database-(Mongo))
 3. [Recommendation Engine](https://github.com/kfrankc/thenextbestbook/wiki/Recommendation-Engine)
 4. [Flask Web App](https://github.com/kfrankc/thenextbestbook/wiki/Flask---Web-App)
 5. [UI](https://github.com/kfrankc/thenextbestbook/wiki/UI)  
