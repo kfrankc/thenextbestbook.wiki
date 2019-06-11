@@ -12,10 +12,6 @@ Amazon Dataset: http://jmcauley.ucsd.edu/data/amazon/index.html
 
 Goodreads Dataset: https://sites.google.com/eng.ucsd.edu/ucsdbookgraph/home
 
-## [Functional Specification](https://github.com/kfrankc/thenextbestbook/wiki/Functional-Specification)
-
-## [Component Specification](https://github.com/kfrankc/thenextbestbook/wiki/Component-Specification)
-
 ## Setup
 Before setting up the components, install all necessary dependencies
 
