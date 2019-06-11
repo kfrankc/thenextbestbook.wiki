@@ -13,6 +13,12 @@ Amazon Dataset: http://jmcauley.ucsd.edu/data/amazon/index.html
 Goodreads Dataset: https://sites.google.com/eng.ucsd.edu/ucsdbookgraph/home
 
 ## Setup
+Before setting up the components, install all necessary dependencies
+
+From the root directory of the project run 
+```bash
+pip install -r requirements.txt
+```
 **thenextbestbook** has five components. The following links details the setup process for each component
 1. [Extract Transform Load](https://github.com/kfrankc/thenextbestbook/wiki/ETL)
 2. 
