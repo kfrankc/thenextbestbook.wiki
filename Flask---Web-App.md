@@ -1,6 +1,6 @@
 ## Description
 
-Flask web application is used to serve the results from MongoDB to the User Interface. The application is also responsible for serving up the static content of the website. All relevant flask files are stored under `thenextbestbook/flask`
+[Flask](http://flask.pocoo.org/) web application is used to serve the results from MongoDB to the User Interface. The application is also responsible for serving up the static content of the website. All relevant flask files are stored under `thenextbestbook/flask`
 
 [pymongo](https://api.mongodb.com/python/current/) library is used to connect to the MongoDB 
 
