@@ -14,7 +14,9 @@ Flask web application is used to serve the results from MongoDB to the User Inte
 
 To start the application run
 
-`python run.py`
+```bash
+python run.py
+```
 
 The application starts by default on localhost and Port number 8080
 
