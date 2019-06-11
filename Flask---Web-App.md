@@ -1,6 +1,6 @@
 ## Description
 
-Flask web application is used to serve the results from MongoDB to the User Interface. The application is also responsible for serving up the static content of the website. 
+Flask web application is used to serve the results from MongoDB to the User Interface. The application is also responsible for serving up the static content of the website. All relevant flask files are stored under `thenextbestbook/flask`
 
 `pymongo` library is used to connect to the MongoDB 
 
