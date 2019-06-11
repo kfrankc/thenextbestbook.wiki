@@ -10,6 +10,7 @@
 In your terminal move to the **ui** folder and run the command `npm install`
 
 **2. Run the application in dev mode** <br>
+In the constant.js file set the BACKEND_HOST address to where your flask application is running <br>
 In your terminal move to the **ui** folder and run the command `npm start`
 navigate to [http://localhost:3000](http://localhost:3000) on your browser to view the app
 
@@ -37,6 +38,7 @@ The src folder contains all the components and the JavaScript scripts for the ap
 </ul>
 </li>
 <li> <i>App.css</i> : The main css file that has styling for all the components in all the pages. </li>
+<li> <I>constants.js</i> : This file contains all constant values that are used in the application </li>
 <li> <i>DemoUsers</i> : This folder contains two routes styled on two demo users that can be reached using the link specified in the Routes file: <a href="http://localhost:3000/retUser">Demo1</a> and <a href="http://localhost:3000/retUser2">Demo2</a>
 </li>
 </ul>
