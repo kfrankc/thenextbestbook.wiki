@@ -2,11 +2,11 @@
 
 Flask web application is used to serve the results from MongoDB to the User Interface. The application is also responsible for serving up the static content of the website. All relevant flask files are stored under `thenextbestbook/flask`
 
-`pymongo` library is used to connect to the MongoDB 
+[pymongo](https://api.mongodb.com/python/current/) library is used to connect to the MongoDB 
 
-`pytest` is used for test cases
+[pytest](https://docs.pytest.org/en/latest/) is used for test cases
 
-`mongomock` is used to mock MongoDB object for test cases 
+[mongomock](https://github.com/mongomock/mongomock) is used to mock MongoDB object for test cases 
 
 
 
