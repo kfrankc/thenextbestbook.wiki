@@ -8,9 +8,13 @@ Download the datasets provided in the README file and store them in `etl/data` f
 
 Run the following spark jobs 
 
-`spark-submit etl/etl_goodreads_script.py`
+```bash
+spark-submit etl/etl_goodreads_script.py
+```
 
-`spark-submit etl/etl_amazon_script.py`
+```bash
+spark-submit etl/etl_amazon_script.py
+```
 
 This will generate `books_with_authors.json` and `ratings_and_reviews.json` files in the data folder
 
