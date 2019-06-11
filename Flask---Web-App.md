@@ -2,6 +2,12 @@
 
 Flask web application is used to serve the results from MongoDB to the User Interface. The application is also responsible for serving up the static content of the website. 
 
+`pymongo` library is used to connect to the MongoDB 
+
+`mongomock` is used to mock MongoDB object for test cases 
+
+
+
 ## Setup
 
 To start the application run
@@ -12,13 +18,15 @@ The application starts by default on localhost and Port number 8080
 
 ## Project Structure
 
-The flask web application follows an MVC architecture. 
+`config.py`: All application related configs such as port number, MongoDB URI are stored in 
 
-All application related configs such as port number, MongoDB URI are stored in `config.py` and `run.py` is used to launch the application
+`run.py`: Used to initialize and launch the application
 
-Under `app/` folder, `__init__.py` is used to initialize the app and make the connection to the database. 
+`app/__init__.py`: Used to create the app context and make the connection to the database. 
 
-Under `app/controllers`, `books.py` has the necessary routes to access the books collection
+`app/controllers/books.py`: provides routes to access the books collection
+
+`app/controllers/models/books.py`: executes the query on the collection and returns the result
 
 ## API's
 
@@ -29,5 +37,9 @@ Description: API to fetch a list of books based on the search query. Returns an 
 **GET** `/books/similarBooks/<book_id>`
 
 Description: API to fetch similar books given a book_id. Return an array of books with title, description, author name, image URL and rating
+
+**GET** `/users/recommendedBooks/<user_id>`
+
+Description: API to fetch recommended books for a given user_id. Returns an array of books with title, description, author name, image URL and rating
 
 
