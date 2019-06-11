@@ -4,7 +4,4 @@ We use [MongoDB](https://www.mongodb.com/what-is-mongodb) for our database solut
 
 # Setup
 
-1. MongoDB's cloud database service [Atlas](https://www.mongodb.com/cloud/atlas) 
-model = RecommendationEngine()
-model.train_svd()
-model.get_top_n(10)
+1. MongoDB's cloud database service [Atlas](https://www.mongodb.com/cloud/atlas)
