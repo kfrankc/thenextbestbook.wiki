@@ -7,21 +7,21 @@
 ## Setup
 
 ### 1. Install dependencies
-In your terminal move to the **ui** folder and run the command 
+In your terminal move to the `ui` folder and run the command 
 ```bash
 npm install
 ```
 
 ### 2. Run the application in dev mode
 In the `constants.js` file set the `BACKEND_HOST` address to where your flask application is running <br>
-In your terminal move to the **ui** folder and run the command 
+In your terminal move to the `ui` folder and run the command 
 ```bash
 npm start
 ```
 navigate to [http://localhost:3000](http://localhost:3000) on your browser to view the app
 
 ### 3. Build the app for production
-In your terminal move to the **ui** folder and run the command 
+In your terminal move to the `ui` folder and run the command 
 ```bash
 npm run build
 ```
