@@ -20,15 +20,15 @@ The application starts by default on localhost and Port number 8080
 
 ## Project Structure
 
-`config.py`: All application related configs such as port number, MongoDB URI are stored in 
+* `config.py`: All application related configs such as port number, MongoDB URI are stored in 
 
-`run.py`: Used to initialize and launch the application
+* `run.py`: Used to initialize and launch the application
 
-`app/__init__.py`: Used to create the app context and make the connection to the database. 
+* `app/__init__.py`: Used to create the app context and make the connection to the database. 
 
-`app/controllers/books.py`: provides routes to access the books collection
+* `app/controllers/books.py`: provides routes to access the books collection
 
-`app/controllers/models/books.py`: executes the query on the collection and returns the result
+* `app/controllers/models/books.py`: executes the query on the collection and returns the result
 
 ## API's
 
