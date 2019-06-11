@@ -5,4 +5,4 @@ We use [MongoDB](https://www.mongodb.com/what-is-mongodb) for our database solut
 # Setup
 
 1. Primary Cluster is setup through MongoDB's cloud database service [Atlas'](https://www.mongodb.com/cloud/atlas). For the purposes of the proof-of-concept app, the M30 cluster is chosen.
-2. `https://github.com/kfrankc/thenextbestbook/tree/master/thenextbestbook/etl/data/mongo_import.sh`
+2. [mongo_import.sh](https://github.com/kfrankc/thenextbestbook/tree/master/thenextbestbook/etl/data/mongo_import.sh)
