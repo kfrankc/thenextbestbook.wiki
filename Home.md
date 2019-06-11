@@ -16,6 +16,6 @@ Goodreads Dataset: https://sites.google.com/eng.ucsd.edu/ucsdbookgraph/home
 **thenextbestbook** has five components that need to be setup prior to launching the project
 1. Extra Transform Load
 2. 
-3. [Recommendation Engine](https://github.com/kfrankc/thenextbestbook/wiki/RecommendationEngine)
+3. [Recommendation Engine](https://github.com/kfrankc/thenextbestbook/wiki/Recommendation-Engine)
 4. Flask
 5. [UI](https://github.com/kfrankc/thenextbestbook/wiki/UI)  
