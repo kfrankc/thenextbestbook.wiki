@@ -14,7 +14,7 @@ Goodreads Dataset: https://sites.google.com/eng.ucsd.edu/ucsdbookgraph/home
 
 ## Setup
 **thenextbestbook** has five components that need to be setup prior to launching the project
-1. [Extract Transform Load] (https://github.com/kfrankc/thenextbestbook/wiki/ETL)
+1. [Extract Transform Load](https://github.com/kfrankc/thenextbestbook/wiki/ETL)
 2. 
 3. [Recommendation Engine](https://github.com/kfrankc/thenextbestbook/wiki/Recommendation-Engine)
 4. [Flask Web App](https://github.com/kfrankc/thenextbestbook/wiki/Flask---Web-App)
