@@ -2,7 +2,7 @@
 
 ### From the left
 
-- **Frank Chen** - ETL expert
-- **Apoorva Shetty** - UI ninja
-- **Thrarun Sikhinam** - Backend gangster
+- **Frank Chen** - ETL Pro
+- **Apoorva Shetty** - UI Ninja
+- **Thrarun Sikhinam** - Backend Gangster
 - **Aditi Singhal** - Machine Learning Wizard 
