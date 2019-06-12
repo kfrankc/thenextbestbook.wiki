@@ -19,7 +19,13 @@ From the root directory of the project run
 ```bash
 pip install -r requirements.txt
 ```
-**thenextbestbook** has five components. The following links details the setup process for each component
+
+**thenextbestbook** has five components. Architecture below:
+
+![](https://drive.google.com/file/d/1Jn20sjhY5KBEy8jSrrhyiMmp1QY-Dbga/view?usp=sharing)
+
+The following links details the setup process for each component
+
 1. [Extract Transform Load](https://github.com/kfrankc/thenextbestbook/wiki/ETL)
 2. [Database](https://github.com/kfrankc/thenextbestbook/wiki/Database-(Mongo))
 3. [Recommendation Engine](https://github.com/kfrankc/thenextbestbook/wiki/Recommendation-Engine)
