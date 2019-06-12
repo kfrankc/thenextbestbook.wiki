@@ -31,3 +31,5 @@ The following links details the setup process for each component
 3. [Recommendation Engine](https://github.com/kfrankc/thenextbestbook/wiki/Recommendation-Engine)
 4. [Flask Web App](https://github.com/kfrankc/thenextbestbook/wiki/Flask---Web-App)
 5. [UI](https://github.com/kfrankc/thenextbestbook/wiki/UI)  
+
+## [About Us](https://github.com/kfrankc/thenextbestbook/wiki/About-us)
