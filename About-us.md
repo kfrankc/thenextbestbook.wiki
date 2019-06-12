@@ -1,4 +1,4 @@
-From the left:(https://github.com/kfrankc/thenextbestbook/blob/master/thenextbestbook/ui/public/images/IMG-0059.JPG)
+From the left:[Image](https://github.com/kfrankc/thenextbestbook/blob/master/thenextbestbook/ui/public/images/IMG-0059.JPG)
 
 -From the left
 
