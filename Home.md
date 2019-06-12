@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 **thenextbestbook** has five components. Architecture below:
 
-![](https://drive.google.com/file/d/1Jn20sjhY5KBEy8jSrrhyiMmp1QY-Dbga/view?usp=sharing)
+![](https://raw.githubusercontent.com/kfrankc/thenextbestbook/master/docs/system_architecture.png)
 
 The following links details the setup process for each component
 
